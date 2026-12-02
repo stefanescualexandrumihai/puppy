@@ -15,3 +15,7 @@ func BigBark() string {
 func Barks() string {
 	return "Woof! Woof!"
 }
+
+func Version3() string {
+	return "1.0.3"
+}
